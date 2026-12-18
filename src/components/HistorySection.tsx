@@ -38,7 +38,7 @@ export default function HistorySection() {
                 style={{ background: 'var(--accent)', border: '2px solid var(--bg-secondary)' }}
               />
               <div
-                className="flex-1 w-full ml-10 sm:ml-0 rounded-2xl p-6 border border-white/10"
+                className="flex-1 self-stretch ml-10 sm:w-full sm:self-auto sm:ml-0 rounded-2xl p-6 border border-white/10"
                 style={{ background: 'var(--bg-tertiary)' }}
               >
                 <span
