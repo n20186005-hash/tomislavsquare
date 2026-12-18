@@ -88,22 +88,28 @@
       "萨格勒布中央车站"
     ],
     "highlight": [
-      "From the square, look across the tram tracks at the symmetrical historicist façade. Use the marked crossing to reach the station entrance.",
-      "S trga pogledajte simetrično historicističko pročelje preko tramvajskih tračnica. Do ulaza prijeđite označenim prijelazom.",
-      "Vom Platz aus sieht man die symmetrische historistische Fassade jenseits der Straßenbahngleise. Nutzen Sie den markierten Übergang zum Eingang.",
-      "从广场隔着电车轨道看车站对称的历史主义立面，经标示的过街通道进入车站。"
+      "The square-facing main entrance is at Trg kralja Tomislava 12. From the park, use the marked crossing over the street and tram tracks, then head for the central doorway of the station building.",
+      "Glavni ulaz prema trgu nalazi se na adresi Trg kralja Tomislava 12. Iz parka prijeđite ulicu i tramvajske tračnice na označenom prijelazu pa krenite prema središnjim vratima kolodvorske zgrade.",
+      "Der Haupteingang zum Platz liegt am Trg kralja Tomislava 12. Gehen Sie vom Park über den markierten Übergang über Straße und Straßenbahngleise zum mittleren Eingang des Bahnhofs.",
+      "面向广场的车站正门位于 Trg kralja Tomislava 12 号。从公园出发，沿标示的人行横道穿过街道和电车轨道，走向车站正立面中央的入口。"
     ],
     "kind": "transit",
     "operator": "HŽ Infrastruktura · HŽ Putnički prijevoz",
     "area": "lower",
     "website": "https://www.hzpp.hr/",
     "context": [
-      "The main building opened in 1892. Its position opposite the park gives rail arrivals a direct view of the monument and the Art Pavilion.",
-      "Glavna zgrada otvorena je 1892. Položaj nasuprot parku daje putnicima pogled na spomenik i Umjetnički paviljon.",
-      "Das Hauptgebäude wurde 1892 eröffnet. Gegenüber dem Park gelegen, bietet es ankommenden Reisenden den Blick zum Denkmal und Kunstpavillon.",
-      "站房于 1892 年启用。出站面对公园，可以顺着广场中轴看到国王雕像与艺术馆。"
+      "Across from Tomislavac, the station that opened in 1892 faces the King Tomislav monument and the Art Pavilion. Inside the station, check the departure board before going to your platform.",
+      "Kolodvor nasuprot Tomislavcu otvoren je 1892. i gleda prema spomeniku kralju Tomislavu i Umjetničkom paviljonu. U kolodvorskoj zgradi provjerite ploču s polascima prije odlaska na peron.",
+      "Der 1892 eröffnete Bahnhof liegt gegenüber dem Tomislavac mit Blick auf das König-Tomislav-Denkmal und den Kunstpavillon. Prüfen Sie in der Bahnhofshalle die Anzeigetafel, bevor Sie zum Bahnsteig gehen.",
+      "车站于 1892 年启用，与 Tomislavac 隔街相望。从站前可以看到国王骑马像和艺术亭。进站后先核对出发显示屏，再前往站台。"
     ],
-    "source": "https://en.wikipedia.org/wiki/Zagreb_Glavni_kolodvor"
+    "source": "https://www.infozagreb.hr/en/explore-zagreb/attractions/squares/king-tomislav-square",
+    "transport": [
+      "Enter from the square through the main doors at Trg kralja Tomislava 12. By tram, use the Glavni kolodvor stop and check ZET for current service.",
+      "S trga uđite kroz glavni ulaz na adresi Trg kralja Tomislava 12. Za tramvaj potražite stajalište Glavni kolodvor i provjerite aktualne linije ZET-a.",
+      "Vom Platz erreichen Sie den Haupteingang am Trg kralja Tomislava 12. Für die Straßenbahn nutzen Sie die Haltestelle Glavni kolodvor und prüfen den aktuellen ZET-Fahrplan.",
+      "从广场一侧的正门进站，地址是 Trg kralja Tomislava 12 号。搭电车可在 Glavni kolodvor 下车，出发前查询 ZET 的当前线路。"
+    ]
   },
   "botanical-garden": {
     "mapName": "Botanički vrt PMF-a",

@@ -61,6 +61,92 @@
       "Središnji ulaz i duga krila s trga se čitaju kao jedinstveno simetrično pročelje.",
       "Vom Platz aus bilden Mitteleingang und lange Flügel eine symmetrische Front.",
       "从广场看，中央入口与向两侧延伸的长翼组成一整面连续对称的站房立面。"
+    ],
+    "faq": [
+      {
+        "question": [
+          "Which entrance should I use from King Tomislav Square?",
+          "Kojim ulazom ući s Trga kralja Tomislava?",
+          "Welchen Eingang nehme ich vom König-Tomislav-Platz aus?",
+          "从托米斯拉夫国王广场走哪个入口进站？"
+        ],
+        "answer": [
+          "From the statue end of the park, use the marked crossing over the tram tracks and street. Head for the central doorway in the façade facing the square, at Trg kralja Tomislava 12.",
+          "Od spomenika prijeđite tramvajske tračnice i ulicu na označenom prijelazu. Uđite kroz središnja vrata na pročelju prema trgu, na adresi Trg kralja Tomislava 12.",
+          "Nehmen Sie vom Reiterdenkmal aus den markierten Übergang über Straßenbahngleise und Straße. Gehen Sie zum mittleren Eingang der Fassade am Trg kralja Tomislava 12.",
+          "从骑马像所在的一端，经标示的人行横道穿过电车轨道和街道，走向面朝广场的站房中央入口，地址是 Trg kralja Tomislava 12 号。"
+        ]
+      },
+      {
+        "question": [
+          "Is Glavni kolodvor the same as the main bus station?",
+          "Jesu li Glavni kolodvor i Autobusni kolodvor isto mjesto?",
+          "Sind Hauptbahnhof und Busbahnhof am selben Ort?",
+          "中央车站和长途汽车站在同一个地方吗？"
+        ],
+        "answer": [
+          "Glavni kolodvor is the main railway station. Zagreb’s long-distance bus station is Autobusni kolodvor. Use the station name on your ticket when planning a transfer and check ZET for the current connection.",
+          "Glavni kolodvor je željeznički kolodvor. Za međugradske autobuse polazište je Autobusni kolodvor. Pri presjedanju provjerite naziv na karti i aktualnu vezu kod ZET-a.",
+          "Glavni kolodvor ist der Hauptbahnhof. Der Fernbusbahnhof heißt Autobusni kolodvor. Richten Sie sich beim Umsteigen nach der Bezeichnung auf Ihrer Fahrkarte und prüfen Sie die aktuelle ZET-Verbindung.",
+          "Glavni kolodvor 是中央火车站，Autobusni kolodvor 是长途汽车站。换乘时先核对票面站名，再查 ZET 的当前接驳班次。"
+        ]
+      },
+      {
+        "question": [
+          "Can I leave luggage at the railway station?",
+          "Mogu li ostaviti prtljagu na kolodvoru?",
+          "Kann ich am Hauptbahnhof Gepäck aufbewahren?",
+          "车站可以寄存行李吗？"
+        ],
+        "answer": [
+          "HŽPP lists luggage lockers at Zagreb Main Station. Check its current luggage-storage information and leave time to retrieve your bags before departure.",
+          "HŽPP navodi ormariće za prtljagu na Zagreb Glavnom kolodvoru. Provjerite aktualne uvjete čuvanja prtljage i ostavite vremena da je preuzmete prije polaska.",
+          "HŽPP führt Schließfächer am Zagreber Hauptbahnhof auf. Prüfen Sie die aktuellen Angaben zur Gepäckaufbewahrung und planen Sie vor der Abfahrt Zeit zum Abholen ein.",
+          "HŽPP 列出萨格勒布中央车站有行李寄存柜。请查询运营方当前的寄存说明，并为发车前取行李留出时间。"
+        ]
+      },
+      {
+        "question": [
+          "Where do I check ticket-office hours and train departures?",
+          "Gdje provjeriti radno vrijeme blagajne i polaske vlakova?",
+          "Wo finde ich Schalterzeiten und Zugabfahrten?",
+          "在哪里查售票窗口和列车发车时间？"
+        ],
+        "answer": [
+          "Look up Zagreb Glavni kolodvor in HŽPP’s station directory for the ticket-office hours. Look up your train separately and check the departure board for the platform when you arrive.",
+          "Radno vrijeme blagajne potražite pod Zagreb Glavni kolodvor na HŽPP-ovu popisu kolodvora. Polazak provjerite u voznom redu, a peron po dolasku na ploči s polascima.",
+          "Suchen Sie im HŽPP-Bahnhofsverzeichnis nach Zagreb Glavni kolodvor. Prüfen Sie Ihre Zugabfahrt separat im Fahrplan und den Bahnsteig bei Ankunft auf der Anzeigetafel.",
+          "在 HŽPP 车站名录里搜索 Zagreb Glavni kolodvor，可查售票窗口时间。发车时间另查列车时刻表，到站后以出发显示屏确认站台。"
+        ]
+      },
+      {
+        "question": [
+          "How do I arrange help boarding a train?",
+          "Kako dogovoriti pomoć pri ulasku u vlak?",
+          "Wie melde ich Hilfe beim Einsteigen an?",
+          "需要协助上下车，应该怎样安排？"
+        ],
+        "answer": [
+          "HŽPP offers free boarding and alighting assistance for passengers with reduced mobility. Contact HŽPP at least 24 hours before travel and confirm where to meet station staff.",
+          "HŽPP nudi besplatnu pomoć pri ulasku i izlasku putnicima smanjene pokretljivosti. Javite se HŽPP-u najmanje 24 sata prije putovanja i potvrdite mjesto susreta s osobljem.",
+          "HŽPP bietet Reisenden mit eingeschränkter Mobilität kostenlose Ein- und Ausstiegshilfe. Melden Sie sich mindestens 24 Stunden vor der Reise bei HŽPP und lassen Sie sich den Treffpunkt bestätigen.",
+          "HŽPP 为行动不便的旅客提供免费的上下车协助。请至少提前 24 小时联系 HŽPP，并确认与车站工作人员碰面的地点。"
+        ]
+      },
+      {
+        "question": [
+          "What can I see between trains?",
+          "Što mogu vidjeti između dva vlaka?",
+          "Was kann ich zwischen zwei Zügen sehen?",
+          "两班火车之间可以去哪儿走走？"
+        ],
+        "answer": [
+          "With enough time to return to your platform, cross to the King Tomislav monument. The Art Pavilion is at the far end of the park. For a short connection, stay near the station entrance.",
+          "Ako imate vremena za povratak na peron, prijeđite ulicu do spomenika kralju Tomislavu. Umjetnički paviljon nalazi se na drugom kraju parka. Pri kratkom presjedanju ostanite blizu ulaza u kolodvor.",
+          "Wenn genug Zeit für den Rückweg zum Bahnsteig bleibt, gehen Sie zum König-Tomislav-Denkmal gegenüber. Der Kunstpavillon steht am anderen Ende des Parks. Bleiben Sie bei knappem Anschluss in Bahnhofsnähe.",
+          "预留足够返回站台的时间，再过街看国王骑马像。艺术亭在公园另一端。如果换乘时间短，建议留在车站入口附近。"
+        ]
+      }
     ]
   },
   "botanical-garden": {

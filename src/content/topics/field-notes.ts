@@ -1,7 +1,15 @@
 import fieldNotes from './field-notes.json';
 import { local, placesBySlug } from './visit';
 
-const notes: Record<string, { before: string; after: string; photoSpot: string[]; architecture: string[] }> = fieldNotes;
+type FieldNote = {
+  before: string;
+  after: string;
+  photoSpot: string[];
+  architecture: string[];
+  faq?: Array<{ question: string[]; answer: string[] }>;
+};
+
+const notes: Record<string, FieldNote> = fieldNotes;
 
 export const guideLabels = {
   about: ['About {name}', 'O lokaciji {name}', 'Über {name}', '关于{name}'],
@@ -48,7 +56,10 @@ export function guideDetails(slug: string, locale: string, access: string) {
     links: [note.before, '', note.after],
     photoSpot: local(note.photoSpot, locale),
     architecture: local(note.architecture, locale),
-    faq: [
+    faq: note.faq?.map(({ question, answer }) => ({
+      question: local(question, locale),
+      answer: local(answer, locale),
+    })) ?? [
       { question: local(guideLabels.access, locale), answer: access },
       { question: local(guideLabels.pair, locale), answer: onward },
     ],

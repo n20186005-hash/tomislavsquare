@@ -1,10 +1,11 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import type { ReactNode } from 'react';
 
 export default function TransportSection() {
   const t = useTranslations('transport');
+  const locale = useLocale();
 
   const transportOptions = [
     {
@@ -87,7 +88,11 @@ export default function TransportSection() {
               key={option.key}
               icon={option.icon}
               title={t(option.key as any)}
-              description={t(`${option.key}Desc` as any)}
+              description={option.key === 'fromStation'
+                ? t.rich('fromStationDesc', {
+                    station: (name) => <a className="underline" href={`/${locale}/zagreb-main-station`}>{name}</a>,
+                  })
+                : t(`${option.key}Desc` as any)}
             />
           ))}
         </div>
@@ -96,7 +101,7 @@ export default function TransportSection() {
   );
 }
 
-function TransportCard({ icon, title, description }: { icon: ReactNode; title: string; description: string }) {
+function TransportCard({ icon, title, description }: { icon: ReactNode; title: string; description: ReactNode }) {
   return (
     <div
       className="rounded-xl p-5 flex gap-4"

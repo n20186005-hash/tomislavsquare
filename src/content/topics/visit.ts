@@ -14,6 +14,7 @@ type Place = {
   operator: string;
   managementNote?: Copy;
   managementSource?: string;
+  transport?: Copy;
   website?: string;
   source?: string;
 };
@@ -80,7 +81,7 @@ export function placeVisit(place: Place, locale: string) {
     directions: `https://www.google.com/maps/dir/?api=1&origin=Trg+kralja+Tomislava%2C+Zagreb&destination=${query}&travelmode=${place.area === 'east' || place.area === 'north' ? 'transit' : 'walking'}`,
     publicTransport: place.area === 'east' || place.area === 'north',
     access: local(access[place.kind], locale),
-    transport: local(transport[place.area], locale),
+    transport: local(place.transport ?? transport[place.area], locale),
     singlePlace: true,
   };
 }

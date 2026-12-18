@@ -54,13 +54,13 @@
     ],
     "nearbyTitle": "Znamenitosti oko trga",
     "nearby": "Tijekom posjeta Trgu Kralja Tomislava lako možete razgledati okolne znamenitosti Lenucijeve potkove, uključujući Park Zrinjevac i Trg bana Jelačića, kao i Hrvatsko narodno kazalište i Botanički vrt.",
-    "description": "Trg Kralja Tomislava, poznat i kao Tomislavac ili Tomislavov trg, jedan je od najljepših i najpoznatijih gradskih parkova u Zagrebu. Smješten točno nasuprot Glavnog kolodvora, posjetitelje dočekuje elegantnim žutim Umjetničkim paviljonom i veličanstvenim konjaničkim spomenikom kralju Tomislavu, prvom hrvatskom kralju. Trg je južna kapija Lenucijeve potkove, omiljeno okupljalište i remek-djelo krajobrazne arhitekture 19. stoljeća.",
+    "description": "Trg kralja Tomislava, Zagrepčanima poznat kao Tomislavac, javni je trg i park u zagrebačkom Donjem gradu. Konjanički spomenik nalazi se na strani prema Glavnom kolodvoru, a žuti Umjetnički paviljon na suprotnom kraju. Odavde možete pješice prema sjeveru duž Lenucijeve zelene potkove.",
     "visitGuide": {
       "title": "Savjeti za posjet",
       "items": [
-        "Izvrsno mjesto za odmor odmah po dolasku na Glavni kolodvor.",
+        "Od kolodvora prijeđite na označenom pješačkom prijelazu i krenite od konjaničkog spomenika.",
         "Savršeno za fotografiranje, posebno u pozadini Umjetničkog paviljona i spomenika.",
-        "Zimi se na trgu često nalazi klizalište zagrebačkog Adventa.",
+        "Na trgu se održavao sezonski Ledeni park. Lokaciju, termine i ulaznice za ovu sezonu provjerite u službenom programu Adventa Zagreb.",
         "Lako dostupan tramvajem, okružen prekrasnom povijesnom arhitekturom."
       ]
     },
@@ -105,7 +105,7 @@
       {
         "id": "events",
         "title": "Događanja i Advent",
-        "content": "Tijekom Adventa u Zagrebu – višekratno proglašavanog jednim od najboljih božićnih sajmova u Europi – na trgu se nalazio Zagrebački ledeni park, veliko klizalište na otvorenom okruženo svjetlima i kućicama. Ljeti se trg pretvara u zelenu oazu za koncerte, piknike i odmor."
+        "content": "Na trgu se u sklopu Adventa Zagreb održavao Ledeni park na otvorenom. Termine i uvjete pristupa provjerite u programu za tu sezonu."
       }
     ]
   },
@@ -141,7 +141,7 @@
       {
         "year": "Danas",
         "title": "Zeleni dnevni boravak Zagreba",
-        "text": "Trg je domaćin koncerata, sajmova i adventskog klizališta. Generacijama putnika pogled na kip, Umjetnički paviljon, zvonike katedrale i zelene obronke Medvednice prva je zagrebačka razglednica."
+        "text": "Generacijama putnika pogled na kip, Umjetnički paviljon, zvonike katedrale i zelene obronke Medvednice prva je zagrebačka razglednica."
       }
     ]
   },
@@ -207,11 +207,11 @@
       },
       {
         "type": "Tramvaj i vlak",
-        "text": "Tramvajske stanice i glavni ulaz na kolodvor nalaze se odmah pokraj trga, s niskopodnim pristupom na većini linija."
+        "text": "Kolodvor i tramvajska stajališta nalaze se uz trg. Za pomoć, pristup i ulazak u vozilo provjerite uvjete kod HŽPP-a ili ZET-a za svoj polazak."
       },
       {
         "type": "Odmor i hladovina",
-        "text": "Klupe, hladovite livade i pristupačni javni WC-i dostupni su na obližnjem kolodvoru."
+        "text": "U parku ima mjesta za sjedenje. Za pristupačne toalete i put do njih pitajte osoblje kolodvora."
       }
     ]
   },
@@ -252,7 +252,7 @@
       },
       {
         "name": "Sezonski prizori",
-        "tip": "Tijekom Adventa klizalište i svjetla stvaraju jedinstvene noćne kadrove; u jesen boje drveća obrubljuju staze."
+        "tip": "Ako je postavljena blagdanska rasvjeta, fotografirajte je sa staze. U jesen krošnje uokviruju put prema Umjetničkom paviljonu."
       }
     ]
   },
@@ -287,8 +287,8 @@
       {
         "kind": "tradition",
         "tag": "Lokalna tradicija",
-        "title": "Zimska čarolija: Ledeni park",
-        "text": "Tijekom Adventa u Zagrebu trg se često pretvara u veliko klizalište na otvorenom. Klizači klize podno kraljeva kipa dok Umjetnički paviljon svijetli iza blagdanskih lampica – prizor koji je Zagreb proslavio diljem Europe."
+        "title": "Sezonski Ledeni park na Tomislavcu",
+        "text": "Na Tomislavcu se u sklopu Adventa Zagreb održavao Ledeni park na otvorenom. Lokaciju i termine za svaku sezonu potražite u službenom programu."
       },
       {
         "kind": "legend",
@@ -368,6 +368,14 @@
       {
         "name": "Registar kulturnih dobara RH",
         "url": "https://registar.kulturnadobra.hr/#/"
+      },
+      {
+        "name": "ZET · Tramvajski vozni red",
+        "url": "https://www.zet.hr/usluge/tramvajski-prijevoz/dnevne-linije/249"
+      },
+      {
+        "name": "Program Adventa Zagreb",
+        "url": "https://www.adventzagreb.hr/"
       }
     ]
   },
@@ -392,7 +400,7 @@
       },
       {
         "question": "Kako doći s Glavnog kolodvora do trga?",
-        "answer": "Jednostavno izađite na glavni izlaz kolodvora – trg je izravno nasuprot, odmah preko ceste. Tramvajske linije 2, 4, 6, 9 i 13 zaustavljaju se na stanici 'Glavni kolodvor'."
+        "answer": "Izađite kroz glavni izlaz prema Trgu kralja Tomislava. Na označenom pješačkom prijelazu prijeđite prema konjaničkom spomeniku. Ako ste stigli tramvajem, koristite isti prijelaz sa strane kolodvora."
       },
       {
         "question": "Je li adventno klizalište doista na ovom trgu?",
@@ -413,6 +421,10 @@
       {
         "question": "Je li trg siguran noću?",
         "answer": "Trg Kralja Tomislava dobro je osvijetljen javni prostor u centru grada i općenito se smatra sigurnim noću. Kao i svugdje u velikom gradu, pazite na okolinu i držite se prometnih ruta."
+      },
+      {
+        "question": "Što je Tomislavac?",
+        "answer": "Tomislavac je zagrebački naziv za Trg kralja Tomislava, trg i park između Glavnog kolodvora i Umjetničkog paviljona. Spomenik kralju Tomislavu nalazi se na kraju trga prema kolodvoru."
       }
     ]
   },
@@ -491,7 +503,7 @@
     "bestTimeSpring": "Proljeće: raskošne cvjetne gredice",
     "bestTimeSummer": "Ljeto: odmor na travnjacima",
     "bestTimeAutumn": "Jesen: prekrasne boje lišća",
-    "bestTimeWinter": "Zima: klizalište tijekom Adventa",
+    "bestTimeWinter": "Zima: pogled na spomenik i Umjetnički paviljon",
     "tip": "Uživajte u parku u zalazak sunca za najljepše svjetlo u pozadini Umjetničkog paviljona i spomenika."
   },
   "tickets": {
@@ -506,13 +518,13 @@
   "transport": {
     "title": "Kako doći",
     "fromCenter": "Od glavnog trga (Ban Jelačić)",
-    "fromCenterDesc": "Kratka šetnja od 10–15 minuta južno kroz parkove Lenucijeve potkove ili dvije stanice tramvajem linijom 6 ili 13.",
+    "fromCenterDesc": "S Trga bana Jelačića krenite prema jugu preko Zrinjevca i pokraj Umjetničkog paviljona do Tomislavca.",
     "fromStation": "Od Glavnog kolodvora",
-    "fromStationDesc": "Nalazi se izravno nasuprot glavnog ulaza – samo prijeđite cestu i na trgu ste.",
+    "fromStationDesc": "Izađite iz <station>Zagreb Glavnog kolodvora</station> kroz glavni izlaz prema trgu na adresi Trg kralja Tomislava 12. Prijeđite ulicu i tramvajske tračnice na označenom pješačkom prijelazu. Konjanički spomenik označava kraj parka prema kolodvoru.",
     "fromAirport": "Od Zračne luke Zagreb",
-    "fromAirportDesc": "Autobusnim prijevozom do Autobusnog kolodvora, zatim tramvajskim linijama 2 ili 6 nekoliko stanica do Glavnog kolodvora.",
+    "fromAirportDesc": "Od zračne luke autobusom do Autobusnog kolodvora, a zatim u aktualnom voznom redu ZET-a provjerite tramvaj do Glavnog kolodvora.",
     "publicTransport": "Javni prijevoz",
-    "publicTransportDesc": "Tramvajske linije 2, 4, 6, 9 i 13 zaustavljaju se izravno na stanici 'Glavni kolodvor', odmah pokraj trga.",
+    "publicTransportDesc": "Za dolazak na trg potražite tramvajsko stajalište Glavni kolodvor. Prije polaska provjerite aktualni vozni red i izmjene linija kod ZET-a.",
     "walking": "Pješice",
     "walkingDesc": "Lako pješački dostupno sa svih središnjih lokacija; trg leži na glavnoj pješačkoj osi Donjeg grada.",
     "driving": "Automobilom",
@@ -702,7 +714,7 @@
       {
         "slug": "advent-king-tomislav-square",
         "label": "Advent u Zagrebu",
-        "text": "Tijekom nagrađivanog Adventa trg je domaćin Klizalištu (Ice Park)."
+        "text": "Ledeni park i sezonska događanja na Tomislavcu, uz poveznicu na službeni program Adventa Zagreb."
       }
     ]
   }

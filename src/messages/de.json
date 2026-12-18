@@ -54,13 +54,13 @@
     ],
     "nearbyTitle": "Sehenswürdigkeiten rund um den Platz",
     "nearby": "Bei einem Besuch des Trg Kralja Tomislava lassen sich die umliegenden Sehenswürdigkeiten des grünen Lenuci-Hufeisens leicht erkunden, darunter der Park Zrinjevac und der Ban-Jelačić-Platz (Trg bana Jelačića) sowie das Kroatische Nationaltheater und der Botanische Garten.",
-    "description": "Der Trg Kralja Tomislava (König-Tomislav-Platz), auch einfach Tomislavac oder Tomislavov trg genannt, ist einer der schönsten und bekanntesten Stadtparks in Zagreb, Kroatien. Direkt gegenüber dem Hauptbahnhof (Glavni kolodvor) gelegen, empfängt er Besucher mit dem eleganten gelben Kunstpavillon und einem majestätischen Reiterdenkmal für König Tomislav, den ersten König Kroatiens. Er ist das südliche Tor zum grünen Lenuci-Hufeisen, ein beliebter Treffpunkt und ein Meisterwerk der Landschaftsarchitektur des 19. Jahrhunderts.",
+    "description": "Der König-Tomislav-Platz (Trg kralja Tomislava), in Zagreb auch Tomislavac genannt, ist ein öffentlicher Platz mit Park in der Unterstadt. Auf der Bahnhofsseite steht das Reiterdenkmal, am anderen Ende der gelbe Kunstpavillon (Umjetnički paviljon). Von hier führt der Spaziergang nach Norden entlang Lenucis Grünem Hufeisen.",
     "visitGuide": {
       "title": "Besuchstipps",
       "items": [
-        "Ein großartiger Ort zum Entspannen direkt nach der Ankunft am Hauptbahnhof.",
+        "Überqueren Sie vom Bahnhof aus die Straße am markierten Fußgängerübergang und gehen Sie zuerst zum Reiterdenkmal.",
         "Perfekt zum Fotografieren, besonders mit dem Kunstpavillon und dem Denkmal im Hintergrund.",
-        "Im Winter beherbergt der Platz oft die magische Eisbahn des Advent in Zagreb.",
+        "Der Platz war Schauplatz des saisonalen Eisparks. Ort, Termine und Eintrittskarten stehen im aktuellen Programm von Advent Zagreb.",
         "Gut mit der Straßenbahn erreichbar und von schöner historischer Architektur umgeben."
       ]
     },
@@ -105,7 +105,7 @@
       {
         "id": "events",
         "title": "Veranstaltungen und Advent",
-        "content": "Während des Advent in Zagreb – mehrfach als einer der besten Weihnachtsmärkte Europas ausgezeichnet – beherbergte der Platz den Zagreber Eispark, eine große Freiluft-Eisbahn, umgeben von Lichtern und Ständen. Im Sommer verwandelt er sich in eine grüne Oase für Konzerte, Picknicks und Entspannung."
+        "content": "Der Platz war im Rahmen von Advent Zagreb Schauplatz des Eisparks unter freiem Himmel. Termine und Zugang stehen im jeweiligen Saisonprogramm."
       }
     ]
   },
@@ -141,7 +141,7 @@
       {
         "year": "Heute",
         "title": "Zagrebs grünes Wohnzimmer",
-        "text": "Der Platz ist Gastgeber für Konzerte, Märkte und die Advent-Eisbahn. Für Generationen von Reisenden ist der Blick auf die Statue, den Kunstpavillon, die Domtürme und den Medvednica-Hügel die erste Postkarte von Zagreb."
+        "text": "Für Generationen von Reisenden ist der Blick auf die Statue, den Kunstpavillon, die Domtürme und den Medvednica-Hügel die erste Postkarte von Zagreb."
       }
     ]
   },
@@ -207,11 +207,11 @@
       },
       {
         "type": "Straßenbahn & Bahn",
-        "text": "Straßenbahnhaltestellen und Bahnhofseingang liegen direkt am Platz, auf den meisten Linien mit stufenlosem Einstieg."
+        "text": "Bahnhof und Straßenbahnhaltestellen liegen am Platz. Fragen Sie HŽPP oder ZET nach Zugang, Einstieg und Unterstützung für Ihre Verbindung."
       },
       {
         "type": "Ruhe & Schatten",
-        "text": "Bänke, schattige Rasenflächen und barrierefreie öffentliche Toiletten gibt es am benachbarten Bahnhof."
+        "text": "Im Park gibt es Sitzgelegenheiten. Auskunft über barrierefreie Toiletten und den Weg dorthin gibt das Bahnhofspersonal."
       }
     ]
   },
@@ -252,7 +252,7 @@
       },
       {
         "name": "Saisonale Motive",
-        "tip": "Im Advent entstehen durch Eisbahn und Lichter einzigartige Nachtaufnahmen; im Herbst säumen die Baumfarben die Wege."
+        "tip": "Wenn die Festbeleuchtung aufgebaut ist, fotografieren Sie von den Wegen aus. Im Herbst rahmen die Bäume den Weg zum Kunstpavillon."
       }
     ]
   },
@@ -287,8 +287,8 @@
       {
         "kind": "tradition",
         "tag": "Lokale Tradition",
-        "title": "Wintermagie: der Eispark",
-        "text": "Während des Advent in Zagreb verwandelt sich der Platz oft in eine große Freiluft-Eisbahn. Schlittschuhläufer gleiten unter der Königsstatue, während der Kunstpavillon hinter den Festlichtern leuchtet – ein Bild, das Zagreb in ganz Europa berühmt gemacht hat."
+        "title": "Saisonaler Eispark auf dem Tomislavac",
+        "text": "Der Tomislavac war im Rahmen von Advent Zagreb Schauplatz des Eisparks unter freiem Himmel. Ort und Termine stehen im offiziellen Programm der jeweiligen Saison."
       },
       {
         "kind": "legend",
@@ -368,6 +368,14 @@
       {
         "name": "Register der Kulturgüter der Republik Kroatien",
         "url": "https://registar.kulturnadobra.hr/#/"
+      },
+      {
+        "name": "ZET · Straßenbahnfahrplan",
+        "url": "https://www.zet.hr/usluge/tramvajski-prijevoz/dnevne-linije/249"
+      },
+      {
+        "name": "Programm von Advent Zagreb",
+        "url": "https://www.adventzagreb.hr/"
       }
     ]
   },
@@ -392,7 +400,7 @@
       },
       {
         "question": "Wie komme ich vom Hauptbahnhof zum Platz?",
-        "answer": "Gehen Sie einfach durch den Haupteingang des Bahnhofs hinaus – der Platz liegt direkt gegenüber, nur über die Straße. Die Straßenbahnlinien 2, 4, 6, 9 und 13 halten an 'Glavni kolodvor'."
+        "answer": "Nehmen Sie den Hauptausgang zum Trg kralja Tomislava. Gehen Sie über den markierten Fußgängerübergang in Richtung Reiterdenkmal. Von der Straßenbahnhaltestelle auf der Bahnhofsseite nehmen Sie denselben Übergang."
       },
       {
         "question": "Ist die Advent-Eisbahn wirklich auf diesem Platz?",
@@ -413,6 +421,10 @@
       {
         "question": "Ist der Platz nachts sicher?",
         "answer": "Der Trg Kralja Tomislava ist ein gut beleuchteter öffentlicher Raum im Stadtzentrum und gilt nachts im Allgemeinen als sicher. Wie überall in einer Großstadt sollten Sie auf Ihre Umgebung achten und gut frequentierte Wege nutzen."
+      },
+      {
+        "question": "Was bedeutet Tomislavac?",
+        "answer": "Tomislavac ist der Zagreber Name für den Trg kralja Tomislava, den Platz mit Park zwischen Hauptbahnhof und Kunstpavillon. Das König-Tomislav-Denkmal steht auf der Bahnhofsseite."
       }
     ]
   },
@@ -491,7 +503,7 @@
     "bestTimeSpring": "Frühling: leuchtende Blumenbeete",
     "bestTimeSummer": "Sommer: Entspannen auf den Rasenflächen",
     "bestTimeAutumn": "Herbst: wunderschöne Laubfarben",
-    "bestTimeWinter": "Winter: Eisbahn während des Advent",
+    "bestTimeWinter": "Winter: Blick auf Denkmal und Kunstpavillon",
     "tip": "Genießen Sie den Park bei Sonnenuntergang für das schönste Licht vor dem Kunstpavillon und dem Denkmal."
   },
   "tickets": {
@@ -506,13 +518,13 @@
   "transport": {
     "title": "Anreise",
     "fromCenter": "Vom Hauptplatz (Ban Jelačić)",
-    "fromCenterDesc": "Ein kurzer 10–15-minütiger Fußweg südlich durch die Parks des Lenuci-Hufeisens oder zwei Straßenbahnhaltestellen mit Linie 6 oder 13.",
+    "fromCenterDesc": "Gehen Sie vom Ban-Jelačić-Platz nach Süden über den Zrinjevac und am Kunstpavillon vorbei bis zum Tomislavac.",
     "fromStation": "Vom Hauptbahnhof",
-    "fromStationDesc": "Direkt gegenüber dem Haupteingang gelegen – einfach die Straße überqueren und schon sind Sie auf dem Platz.",
+    "fromStationDesc": "Verlassen Sie den <station>Zagreber Hauptbahnhof (Glavni kolodvor)</station> durch den Haupteingang zum Platz an der Adresse Trg kralja Tomislava 12. Überqueren Sie Straße und Straßenbahngleise am markierten Fußgängerübergang. Das Reiterdenkmal steht am bahnhofsseitigen Ende des Parks.",
     "fromAirport": "Vom Flughafen Zagreb",
-    "fromAirportDesc": "Mit dem Flughafenshuttle zum Busbahnhof (Autobusni kolodvor), dann mit den Straßenbahnlinien 2 oder 6 einige Haltestellen bis Glavni kolodvor.",
+    "fromAirportDesc": "Nehmen Sie den Flughafenbus zum Busbahnhof (Autobusni kolodvor). Die Weiterfahrt mit der Straßenbahn zum Glavni kolodvor finden Sie im aktuellen ZET-Fahrplan.",
     "publicTransport": "Öffentliche Verkehrsmittel",
-    "publicTransportDesc": "Die Straßenbahnlinien 2, 4, 6, 9 und 13 halten direkt an 'Glavni kolodvor' (Hauptbahnhof), direkt neben dem Platz.",
+    "publicTransportDesc": "Die Straßenbahnhaltestelle am Platz heißt Glavni kolodvor. Informieren Sie sich vor der Fahrt bei ZET über Fahrplan und Umleitungen.",
     "walking": "Zu Fuß",
     "walkingDesc": "Von allen zentralen Orten Zagrebs bequem zu Fuß erreichbar; der Platz liegt auf der Hauptfußgängerachse der Unterstadt.",
     "driving": "Mit dem Auto",
@@ -702,7 +714,7 @@
       {
         "slug": "advent-king-tomislav-square",
         "label": "Zagreber Advent",
-        "text": "Während des preisgekrönten Advents ist der Platz Schauplatz des Ice Parks."
+        "text": "Eispark und saisonale Veranstaltungen auf dem Tomislavac mit Verweis auf das offizielle Programm von Advent Zagreb."
       }
     ]
   }

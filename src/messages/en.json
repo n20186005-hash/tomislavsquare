@@ -54,13 +54,13 @@
     ],
     "nearbyTitle": "Landmarks Around the Square",
     "nearby": "When visiting Trg Kralja Tomislava, you can easily explore the surrounding landmarks of Zagreb's Green Horseshoe, including Zrinjevac Park and Ban Jelačić Square (Trg bana Jelačića), as well as the Croatian National Theatre and the Botanical Garden.",
-    "description": "Trg Kralja Tomislava (King Tomislav Square), also known simply as Tomislavac or Tomislavov trg, is one of the most beautiful and prominent urban parks in Zagreb, Croatia. Located right across from the Main Railway Station (Glavni kolodvor), it welcomes visitors with the elegant yellow Art Pavilion and a majestic equestrian monument to King Tomislav, the first King of Croatia. It is the southern gateway of Lenuci's Green Horseshoe, a popular meeting place and a masterpiece of 19th-century landscape architecture.",
+    "description": "King Tomislav Square (Trg kralja Tomislava), known locally as Tomislavac, is a public square and park in Zagreb’s Lower Town. Look for the equestrian monument at the railway-station end and the yellow Art Pavilion (Umjetnički paviljon) at the far end. The square is a starting point for walking north along Lenuci’s Green Horseshoe.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
-        "A great place to relax right after arriving at the Main Railway Station.",
+        "From the station, cross at the marked pedestrian crossing and start at the equestrian statue.",
         "Perfect for photography, especially with the Art Pavilion and the monument in the background.",
-        "In winter, the square often hosts the magical ice rink of Advent in Zagreb.",
+        "The square has hosted the seasonal Ice Park. Check the official Advent Zagreb programme for this year’s location, dates and tickets.",
         "Easily accessible by tram, and surrounded by beautiful historic architecture."
       ]
     },
@@ -105,7 +105,7 @@
       {
         "id": "events",
         "title": "Events & Advent",
-        "content": "During Advent in Zagreb – repeatedly voted one of Europe's best Christmas markets – the square has hosted the Zagreb Ice Park, a large outdoor skating rink surrounded by lights and stalls. In summer it turns into a green oasis for concerts, picnics and relaxation."
+        "content": "The square has hosted the outdoor Ice Park as part of Advent Zagreb. Check each edition’s programme for dates and access."
       }
     ]
   },
@@ -141,7 +141,7 @@
       {
         "year": "Today",
         "title": "Zagreb's green living room",
-        "text": "The square hosts concerts, markets and the Advent ice park. For generations of travellers, the view of the statue, the Art Pavilion, the cathedral towers and Medvednica hill is the first postcard of Zagreb."
+        "text": "For generations of travellers, the view of the statue, the Art Pavilion, the cathedral towers and Medvednica hill is the first postcard of Zagreb."
       }
     ]
   },
@@ -207,11 +207,11 @@
       },
       {
         "type": "Tram & Train",
-        "text": "Tram stops and the station entrance sit right beside the square, with level boarding on most routes."
+        "text": "The station and tram stops are beside the square. Check with HŽPP or ZET for assistance, boarding and access to your specific service."
       },
       {
         "type": "Rest & Shade",
-        "text": "Benches, shaded lawns and accessible public toilets are available at the neighbouring station."
+        "text": "The park has places to sit. Ask station staff about accessible toilets and the current route to them."
       }
     ]
   },
@@ -252,7 +252,7 @@
       },
       {
         "name": "Seasonal views",
-        "tip": "During Advent the ice rink and lights create unique night shots; in autumn the tree colours line the pathways."
+        "tip": "If festive lights are up, photograph them from the paths. In autumn, the trees frame the walk towards the Art Pavilion."
       }
     ]
   },
@@ -287,8 +287,8 @@
       {
         "kind": "tradition",
         "tag": "Local Tradition",
-        "title": "Winter magic: the Ice Park",
-        "text": "During Advent in Zagreb, the square often turns into a large open-air skating rink. Ice skaters glide beneath the king's statue while the Art Pavilion glows behind the festive lights – a picture that has made Zagreb famous across Europe."
+        "title": "Seasonal Ice Park at Tomislavac",
+        "text": "Advent Zagreb has used the square for its open-air Ice Park. The official programme lists the location and operating dates for each edition."
       },
       {
         "kind": "legend",
@@ -368,6 +368,14 @@
       {
         "name": "Register of Cultural Goods of the Republic of Croatia",
         "url": "https://registar.kulturnadobra.hr/#/"
+      },
+      {
+        "name": "ZET · Tram timetables",
+        "url": "https://www.zet.hr/usluge/tramvajski-prijevoz/dnevne-linije/249"
+      },
+      {
+        "name": "Advent Zagreb programme",
+        "url": "https://www.adventzagreb.hr/"
       }
     ]
   },
@@ -392,7 +400,7 @@
       },
       {
         "question": "How do I get from the Main Railway Station to the square?",
-        "answer": "Simply walk out of the station's main entrance – the square is directly opposite, just across the street. Tram lines 2, 4, 6, 9 and 13 stop at 'Glavni kolodvor'."
+        "answer": "Use the main doors facing Trg kralja Tomislava. Cross at the marked pedestrian crossing and head towards the equestrian statue. If you arrived by tram, use the same crossing from the station side."
       },
       {
         "question": "Is the Advent ice rink really on this square?",
@@ -413,6 +421,10 @@
       {
         "question": "Is the square safe at night?",
         "answer": "Trg Kralja Tomislava is a well-lit public space in the city centre and is generally considered safe at night. As anywhere in a large city, stay aware of your surroundings and keep to well-used routes."
+      },
+      {
+        "question": "What does Tomislavac refer to?",
+        "answer": "Tomislavac is the local name for Trg kralja Tomislava, the square and park between Zagreb Main Station and the Art Pavilion. The King Tomislav monument stands at the station end of the square."
       }
     ]
   },
@@ -491,7 +503,7 @@
     "bestTimeSpring": "Spring: Vibrant floral displays",
     "bestTimeSummer": "Summer: Relaxing on the lawns",
     "bestTimeAutumn": "Autumn: Beautiful foliage colours",
-    "bestTimeWinter": "Winter: Ice skating park during Advent",
+    "bestTimeWinter": "Winter: views of the monument and Art Pavilion",
     "tip": "Enjoy the park at sunset for the best lighting against the Art Pavilion and the monument."
   },
   "tickets": {
@@ -506,13 +518,13 @@
   "transport": {
     "title": "How to Get Here",
     "fromCenter": "From Main Square (Ban Jelačić)",
-    "fromCenterDesc": "A short 10–15 minute walk south through the parks of the Green Horseshoe, or two tram stops on lines 6 or 13.",
+    "fromCenterDesc": "Walk south from Ban Jelačić Square through Zrinjevac and past the Art Pavilion to reach Tomislavac.",
     "fromStation": "From Main Train Station",
-    "fromStationDesc": "Located immediately opposite the main entrance – just cross the street and you are on the square.",
+    "fromStationDesc": "Leave <station>Zagreb Main Station (Glavni kolodvor)</station> through the main doors facing the square at Trg kralja Tomislava 12. Use the marked pedestrian crossing over the street and tram tracks. The equestrian statue marks the station end of the park.",
     "fromAirport": "From Zagreb Airport",
-    "fromAirportDesc": "Take the airport shuttle bus to the main bus station (Autobusni kolodvor), then tram lines 2 or 6 a few stops to Glavni kolodvor.",
+    "fromAirportDesc": "Take the airport shuttle to the main bus station (Autobusni kolodvor), then check ZET for the onward tram to Glavni kolodvor.",
     "publicTransport": "Public Transport",
-    "publicTransportDesc": "Tram lines 2, 4, 6, 9 and 13 stop directly at 'Glavni kolodvor' (Main Station), right next to the square.",
+    "publicTransportDesc": "For the square, look for the Glavni kolodvor tram stop. Check the current ZET timetable and any diversions before setting out.",
     "walking": "Walking",
     "walkingDesc": "Easily walkable from all central Zagreb locations; the square lies on the main pedestrian axis of the Lower Town.",
     "driving": "Driving",
@@ -702,7 +714,7 @@
       {
         "slug": "advent-king-tomislav-square",
         "label": "Advent in Zagreb",
-        "text": "The square hosts Zagreb’s Ice Park during the award-winning Advent season."
+        "text": "Ice Park and seasonal events at Tomislavac, with links to the official Advent Zagreb programme."
       }
     ]
   }

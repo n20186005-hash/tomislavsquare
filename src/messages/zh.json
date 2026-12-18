@@ -54,13 +54,13 @@
     ],
     "nearbyTitle": "广场周边地标",
     "nearby": "游览托米斯拉夫国王广场时，您还可以轻松探访“绿马蹄”沿线的周边地标，包括兹林耶瓦茨公园（Zrinjevac）和耶拉契奇总督广场（Trg bana Jelačića），以及克罗地亚国家剧院和植物园。",
-    "description": "托米斯拉夫国王广场（Trg Kralja Tomislava），当地人常简称为 Tomislavac 或 Tomislavov trg，是克罗地亚萨格勒布最美丽、最著名的城市公园之一。它位于中央火车站（Glavni kolodvor）正对面，以优雅的黄色艺术亭和克罗地亚第一位国王——托米斯拉夫国王的庄严骑马纪念碑迎接每一位游客。这里是莱努奇绿马蹄（Lenucijeva potkova）的南大门，既是热门的聚会场所，也是19世纪景观建筑的杰作。",
+    "description": "托米斯拉夫国王广场（Trg kralja Tomislava，当地也叫 Tomislavac）是萨格勒布下城区的一座公共广场兼公园。靠中央车站的一端立着国王骑马像，另一端是黄色的艺术亭（Umjetnički paviljon）。从这里可以沿莱努奇绿马蹄的公园带向北步行。",
     "visitGuide": {
       "title": "游览建议",
       "items": [
-        "抵达中央火车站后放松身心的绝佳去处。",
+        "从中央车站经标示的人行横道过街，可以先到国王骑马像前。",
         "非常适合摄影，尤其以艺术亭和纪念碑为背景。",
-        "冬季时，广场通常会变成“萨格勒布降临节”的梦幻溜冰场。",
+        "广场曾举办季节性的露天冰场。请在萨格勒布降临节官方节目单核对当季地点、日期和票务。",
         "电车可达，交通便利，周围环绕着美丽的历史建筑。"
       ]
     },
@@ -105,7 +105,7 @@
       {
         "id": "events",
         "title": "活动与降临节",
-        "content": "在“萨格勒布降临节”（多次被评为欧洲最佳圣诞集市之一）期间，广场曾化身萨格勒布冰雪公园（Zagreb Ice Park）——一个被灯光和摊位环绕的大型户外溜冰场。夏季它则成为举办音乐会、野餐和休闲的绿色绿洲。"
+        "content": "广场曾在萨格勒布降临节期间举办露天冰场。活动日期和入场安排请查当季节目单。"
       }
     ]
   },
@@ -141,7 +141,7 @@
       {
         "year": "今天",
         "title": "萨格勒布的绿色客厅",
-        "text": "广场举办音乐会、集市和降临节溜冰场。对一代代旅行者来说，雕像、艺术亭、教堂钟楼与梅德韦德尼察山（Medvednica）构成的画面，是萨格勒布的第一张明信片。"
+        "text": "对一代代旅行者来说，雕像、艺术亭、教堂钟楼与梅德韦德尼察山（Medvednica）构成的画面，是萨格勒布的第一张明信片。"
       }
     ]
   },
@@ -207,11 +207,11 @@
       },
       {
         "type": "电车与火车",
-        "text": "电车站与火车站入口紧邻广场，大部分线路为低地板、平齐上下车。"
+        "text": "车站和电车站都在广场旁。需要乘车协助时，请向 HŽPP 或 ZET 核对所乘班次的进站、上车和协助安排。"
       },
       {
         "type": "休息与遮荫",
-        "text": "附近车站提供长椅、遮荫草坪和无障碍公共卫生间。"
+        "text": "公园内有休息座位。无障碍洗手间的位置和通行路线可向车站工作人员询问。"
       }
     ]
   },
@@ -252,7 +252,7 @@
       },
       {
         "name": "四季皆景",
-        "tip": "降临节期间溜冰场与灯光是独特的夜景；秋季金黄树叶沿步道铺展。"
+        "tip": "如果现场已布置节日灯光，可以在步道上取景。秋天可沿树木夹道的步道拍向艺术亭。"
       }
     ]
   },
@@ -287,8 +287,8 @@
       {
         "kind": "tradition",
         "tag": "地方传统",
-        "title": "冬季魔力：冰雪公园",
-        "text": "在“萨格勒布降临节”期间，广场常化身为大型户外溜冰场。滑冰者在国王雕像下滑行，艺术亭在节日灯光后熠熠生辉——这幅画面让萨格勒布闻名欧洲。"
+        "title": "曾在 Tomislavac 举办的季节性冰场",
+        "text": "Tomislavac 曾是萨格勒布降临节露天冰场的举办地。当季地点和运营日期请查官方节目单。"
       },
       {
         "kind": "legend",
@@ -368,6 +368,14 @@
       {
         "name": "克罗地亚国家文化遗产登记册",
         "url": "https://registar.kulturnadobra.hr/#/"
+      },
+      {
+        "name": "ZET · 电车时刻表",
+        "url": "https://www.zet.hr/usluge/tramvajski-prijevoz/dnevne-linije/249"
+      },
+      {
+        "name": "萨格勒布降临节官方节目单",
+        "url": "https://www.adventzagreb.hr/"
       }
     ]
   },
@@ -392,7 +400,7 @@
       },
       {
         "question": "如何从中央火车站到达广场？",
-        "answer": "走出火车站正门即可——广场就在马路正对面。有轨电车2、4、6、9和13号线在“Glavni kolodvor”站停靠。"
+        "answer": "从面向 Trg kralja Tomislava 的正门出站，经标示的人行横道走向国王骑马像。如果在车站一侧下电车，也可使用这个过街点。"
       },
       {
         "question": "降临节溜冰场真的在这个广场上吗？",
@@ -413,6 +421,10 @@
       {
         "question": "广场晚上安全吗？",
         "answer": "托米斯拉夫国王广场是市中心照明良好的公共空间，夜间一般认为安全。与任何大城市一样，请留意周围环境，尽量走人员较多的路线。"
+      },
+      {
+        "question": "Tomislavac 指的是哪里？",
+        "answer": "Tomislavac 是当地人对托米斯拉夫国王广场（Trg kralja Tomislava）的称呼，指中央车站与艺术亭之间的广场和公园。国王骑马像位于广场靠车站的一端。"
       }
     ]
   },
@@ -491,7 +503,7 @@
     "bestTimeSpring": "春季：生机勃勃的花卉展示",
     "bestTimeSummer": "夏季：在草坪上放松休闲",
     "bestTimeAutumn": "秋季：美丽的秋叶色彩",
-    "bestTimeWinter": "冬季：降临节期间的溜冰公园",
+    "bestTimeWinter": "冬季：从步道看国王骑马像与艺术亭",
     "tip": "在日落时分游览公园，可以欣赏到艺术亭和纪念碑最美的光影效果。"
   },
   "tickets": {
@@ -506,13 +518,13 @@
   "transport": {
     "title": "交通指南",
     "fromCenter": "从主广场 (Ban Jelačić)",
-    "fromCenterDesc": "向南穿过绿马蹄公园步行约10-15分钟，或乘6、13路电车两站。",
+    "fromCenterDesc": "从耶拉契奇广场向南步行，经兹里涅瓦茨公园和艺术亭到 Tomislavac。",
     "fromStation": "从中央火车站",
-    "fromStationDesc": "位于火车站正门正对面——过马路即达。",
+    "fromStationDesc": "从位于 Trg kralja Tomislava 12 号的<station>萨格勒布中央车站（Glavni kolodvor）</station>朝广场的正门出来，沿标示的人行横道穿过街道和电车轨道。国王骑马像就在公园靠车站的一端。",
     "fromAirport": "从萨格勒布机场",
-    "fromAirportDesc": "乘坐机场穿梭巴士至中央汽车站（Autobusni kolodvor），再换乘2或6路电车数站至 Glavni kolodvor。",
+    "fromAirportDesc": "从机场乘接驳巴士到长途汽车站（Autobusni kolodvor），再查 ZET 当前班次，换乘前往中央车站（Glavni kolodvor）的电车。",
     "publicTransport": "公共交通",
-    "publicTransportDesc": "有轨电车2、4、6、9和13号线在'Glavni kolodvor'（中央火车站）站直接停靠，就在广场旁边。",
+    "publicTransportDesc": "前往广场可在 Glavni kolodvor 电车站下车。出发前请查 ZET 的最新班次和改道公告。",
     "walking": "步行",
     "walkingDesc": "从萨格勒布市中心各处均可轻松步行抵达；广场位于下城区主要步行轴线之上。",
     "driving": "自驾",
@@ -702,7 +714,7 @@
       {
         "slug": "advent-king-tomislav-square",
         "label": "萨格勒布降临节",
-        "text": "在屡获殊荣的降临节期间，广场设有滑冰公园（Ice Park）。"
+        "text": "了解 Tomislavac 的冰场和季节性活动，并查阅萨格勒布降临节官方节目单。"
       }
     ]
   }

@@ -3,6 +3,16 @@ import { local, placesBySlug } from './visit';
 type Copy = readonly string[];
 type VisitFact = { hours?: Copy; price?: Copy | string; source: string; priceSource?: string; notice?: Copy; transport?: Copy };
 const facts: Record<string, VisitFact> = {
+  'zagreb-main-station': {
+    hours: [
+      'Check the Zagreb Glavni kolodvor listing for ticket-office hours. Check your train’s departure separately in the timetable.',
+      'Radno vrijeme blagajne provjerite pod Zagreb Glavni kolodvor. Polazak svojeg vlaka provjerite u voznom redu.',
+      'Die Schalterzeiten stehen im Eintrag Zagreb Glavni kolodvor. Die Abfahrt Ihres Zuges prüfen Sie separat im Fahrplan.',
+      '售票窗口时间请查 Zagreb Glavni kolodvor 的车站条目。列车发车时间请另查列车时刻表。',
+    ],
+    source: 'https://www.hzpp.hr/en/railway-stations',
+    priceSource: 'https://www.hzpp.hr/en/',
+  },
   'maksimir-park': {
     hours: ['Park paths are open 24 hours. The zoo and other facilities have separate hours.', 'Park je otvoren 24 sata. Zoološki vrt i drugi sadržaji imaju zasebno radno vrijeme.', 'Der Park ist rund um die Uhr geöffnet. Zoo und Einrichtungen haben eigene Zeiten.', '公园步道全天开放。动物园及园内设施有各自的开放时间。'],
     source: 'https://park-maksimir.hr/faq-items/koje-je-radno-vrijeme-parka-maksimir/',
