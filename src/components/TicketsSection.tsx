@@ -1,15 +1,16 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 export default function TicketsSection() {
   const t = useTranslations('tickets');
+  const locale = useLocale();
 
   return (
     <section className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
       <div className="max-w-4xl mx-auto">
         <h2
-          className="font-display text-3xl sm:text-4xl font-semibold mb-6"
+          className={`font-display text-3xl sm:text-4xl font-semibold mb-6${locale === 'de' ? ' hyphens-auto [overflow-wrap:anywhere]' : ''}`}
           style={{ color: 'var(--text-primary)' }}
         >
           {t('title')}

@@ -1,4 +1,4 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useLocale, useTranslations, useMessages } from 'next-intl';
 
 function Stars({ count }: { count: number }) {
   return (
@@ -21,6 +21,7 @@ function Stars({ count }: { count: number }) {
 
 export default function Reviews() {
   const t = useTranslations('reviews');
+  const locale = useLocale();
   const messages = useMessages() as any;
   const items = (messages?.reviews?.items || []) as Array<{
     name: string;
@@ -35,7 +36,7 @@ export default function Reviews() {
     <section id="reviews" className="section-padding">
       <div className="max-w-5xl mx-auto">
         <h2
-          className="font-display text-3xl sm:text-4xl font-semibold mb-6"
+          className={`font-display text-3xl sm:text-4xl font-semibold mb-6${locale === 'de' ? ' hyphens-auto [overflow-wrap:anywhere]' : ''}`}
           style={{ color: 'var(--text-primary)' }}
         >
           {t('title')}
