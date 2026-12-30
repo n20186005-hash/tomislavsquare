@@ -429,48 +429,9 @@
     ]
   },
   "weather": {
-    "title": "Vrijeme i prognoza",
-    "subtitle": "Trenutačne prilike na trgu i petodnevna prognoza",
-    "note": "Trenutačne prilike i petodnevna prognoza za trg, osvježava se svakih 30 minuta. Izvor podataka:",
-    "labels": {
-      "current": "Trenutačne prilike",
-      "feelsLike": "Osjećaj",
-      "humidity": "Vlažnost",
-      "wind": "Vjetar",
-      "precipitation": "Oborine"
-    },
-    "unavailableTitle": "Vremenski podaci nedostupni",
-    "unavailableText": "Trenutačna prognoza nije mogla biti učitana. Trenutačne prilike u Zagrebu provjerite na Open-Meteo.",
-    "codes": {
-      "0": "Vedro",
-      "1": "Uglavnom vedro",
-      "2": "Djelomice oblačno",
-      "3": "Oblačno",
-      "45": "Magla",
-      "48": "Magla s injem",
-      "51": "Slaba rosulja",
-      "53": "Umjerena rosulja",
-      "55": "Gusta rosulja",
-      "56": "Slaba ledena rosulja",
-      "57": "Gusta ledena rosulja",
-      "61": "Slaba kiša",
-      "63": "Umjerena kiša",
-      "65": "Jaka kiša",
-      "66": "Slaba ledena kiša",
-      "67": "Jaka ledena kiša",
-      "71": "Slab snijeg",
-      "73": "Umjeren snijeg",
-      "75": "Jak snijeg",
-      "77": "Snježna zrnca",
-      "80": "Slabi pljuskovi",
-      "81": "Umjereni pljuskovi",
-      "82": "Siloviti pljuskovi",
-      "85": "Slabi snježni pljuskovi",
-      "86": "Jaki snježni pljuskovi",
-      "95": "Grmljavinsko nevrijeme",
-      "96": "Grmljavinsko nevrijeme sa slabom tučom",
-      "99": "Grmljavinsko nevrijeme s jakom tučom"
-    }
+    "title": "Vrijeme u Zagrebu",
+    "subtitle": "Prije šetnje trgom provjerite današnju prognozu Državnog hidrometeorološkog zavoda (DHMZ).",
+    "forecast": "Zagreb danas na stranicama DHMZ-a"
   },
   "basicInfo": {
     "title": "Osnovne informacije",

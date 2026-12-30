@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const pages = [
     '',
+    '/zagreb-route-map',
     ...TOPIC_SLUGS.map((slug) => `/${slug}`),
   ];
 
@@ -23,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
       entries.push({
         url: `${baseUrl}/${locale}${page}`,
-        lastModified,
+        lastModified: page === '/zagreb-route-map' ? undefined : lastModified,
         changeFrequency: 'weekly',
         priority: page === '' ? 1 : 0.8,
         alternates: {

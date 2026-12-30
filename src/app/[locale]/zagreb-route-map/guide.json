@@ -1,0 +1,538 @@
+{
+  "hr": {
+    "title": "Zagreb • pet ruta na karti",
+    "description": "Odaberite jednu od pet zagrebačkih ruta. Usporedite 15 postaja, vrijeme za šetnju i prijevoz do Samobora.",
+    "intro": "Imate samo jutro? Krenite na Dolac. Za hlad birajte Maksimir, za večernje odraze Bundek južno od Save. S djecom najprije provjerite muzej. Za Samobor ostavite pola dana.",
+    "caption": "Shema bez mjerila • procjene u minutama od prve postaje, osim izleta iz Zagreba",
+    "routes": [
+      {
+        "name": "Kultura • Gornji grad",
+        "note": "Za ljubitelje tržnica. Krenite prije ručka, bez rezervacije. Ako nosite kolica, potražite prilaz preko ulice Pod zidom umjesto glavnih stuba.",
+        "stops": [
+          {
+            "name": "Trg bana Jelačića",
+            "note": "Ujutro se nađite kod konja i pogledajte prema sjeveru."
+          },
+          {
+            "name": "Tržnica Dolac",
+            "note": "Ujutro uz stube do crvenih suncobrana. Razgled je besplatan, kupnja po želji."
+          },
+          {
+            "name": "Kamenita vrata",
+            "note": "Prije podne preko Radićeve uzbrdo. Prođite tiho pokraj kapelice i ostavite prolaz slobodan."
+          }
+        ]
+      },
+      {
+        "name": "Priroda • Maksimir",
+        "note": "Za promatranje ptica dođite tramvajem do Maksimira. Za ovu šetnju ne treba ulaznica za zoološki vrt. Za povratak istom alejom ostavite 20–30 min.",
+        "stops": [
+          {
+            "name": "Glavni ulaz u Maksimir",
+            "note": "Rano proučite plan uz ulaz i pronađite ravnu os parka."
+          },
+          {
+            "name": "Glavna aleja",
+            "note": "Ujutro ravno od ulaza do klupa. Poslušajte kako se glasanje ptica mijenja između travnjaka i krošanja."
+          },
+          {
+            "name": "Vidikovac",
+            "note": "Prije podne nastavite do podnožja i pogledajte natrag niz aleju. Ostanite vani."
+          }
+        ]
+      },
+      {
+        "name": "Voda • Bundek",
+        "note": "Zagreb je u unutrašnjosti. Za fotografiranje uz vodu dođite autobusom s Glavnog kolodvora prema Bundeku. Šetnja bez rezervacije, držite se pješačke staze.",
+        "stops": [
+          {
+            "name": "Most slobode • južna obala",
+            "note": "Kasno poslijepodne s nasipa pratite tok Save."
+          },
+          {
+            "name": "Malo jezero",
+            "note": "Popodne prema istoku. Promatrajte ptice sa staze bez ulaska u trsku."
+          },
+          {
+            "name": "Veliko jezero",
+            "note": "Predvečer dalje na istok do uređene obale. Uhvatite odraz prije sumraka."
+          }
+        ]
+      },
+      {
+        "name": "Obitelj • strojevi i vlakovi",
+        "note": "S djecom prvo provjerite radno vrijeme i cijene. Za planetarij posebno provjerite termin i kartu. Ako je muzej zatvoren, počnite na kolodvoru.",
+        "stops": [
+          {
+            "name": "Tehnički muzej Nikola Tesla",
+            "note": "Ujutro na Savskoj 18 kupite kartu. Neka djeca odaberu jedno vozilo i nacrtaju kotače."
+          },
+          {
+            "name": "Glavni kolodvor",
+            "note": "Prije ručka hodajte prema istoku Mihanovićevom i pronađite sat na pročelju kolodvora."
+          },
+          {
+            "name": "Spomenik kralju Tomislavu",
+            "note": "Oko podneva prijeđite prugu tramvaja na označenom prijelazu pa usporedite konja s vozilima iz muzeja."
+          }
+        ]
+      },
+      {
+        "name": "Izlet • Samobor i šumski rub",
+        "note": "Iz Zagreba s Črnomerca autobusom do Samobora, 30–60 min po smjeru. Prije kupnje karte provjerite povratak. Uračunajte ručak i 40–60 min za povratak pješice do autobusa i čekanje.",
+        "stops": [
+          {
+            "name": "Trg kralja Tomislava u Samoboru",
+            "note": "Ujutro od autobusnog kolodvora 15–25 min pješice do trga. Pronađite potok Gradnu."
+          },
+          {
+            "name": "Samoborski muzej",
+            "note": "Prije ručka uz Gradnu prema zapadu do pročelja Livadićeva dvorca. Obilazak izvana."
+          },
+          {
+            "name": "Vugrinščak",
+            "note": "Sredinom dana nastavite uz potok do podnožja šume. Okrenite se prije uspona prema ruševinama."
+          }
+        ]
+      }
+    ],
+    "walk": "Pješice",
+    "stay": "Zadržavanje",
+    "free": "Na otvorenom bez ulaznice",
+    "tips": "Planiranje puta",
+    "advice": [
+      "Spremite vozni red izvan mreže. Provjerite roaming i utikač za utičnice C/F. Ponesite karticu i sitne eure za tržnicu. Provjerite uvjete ulaska prema putovnici i spremite kopije dokumenata, plana i police osiguranja.",
+      "U gužvi zatvorite torbu. Kod kapelice pokrijte ramena. Napojnica je dobrovoljna. U hitnom slučaju nazovite 112."
+    ],
+    "faqTitle": "Česta pitanja",
+    "faq": [
+      [
+        "Što ako imam samo sat vremena?",
+        "Od trga bana Jelačića do Dolca pa natrag. Ostavite uspon za drugi put."
+      ],
+      [
+        "Mogu li bez auta u Samobor?",
+        "Da. Provjerite polazak s Črnomerca za svoj dan, posebno nedjeljom."
+      ],
+      [
+        "Gdje ljeti izbjeći vrućinu?",
+        "Rano u Maksimir. Bundek posjetite kad sunce oslabi."
+      ],
+      [
+        "Što s djecom po kiši?",
+        "Ako muzej radi, ostanite uz postav i preskočite hodanje do vlaka."
+      ]
+    ],
+    "other": "Zelena potkova • zasebna šetnja",
+    "tour": "Za priče licenciranog vodiča provjerite slobodan termin. Privatna šetnja traje dva sata i kreće s Trga kralja Tomislava u Zagrebu preko Umjetničkog paviljona izvana i Zrinjevca do Dolca i Gornjega grada. Ulaznice za muzeje nisu uključene. Za uključenu kartu uspinjače provjerite promet.",
+    "disclosure": "Za rezervaciju putem ove poveznice možemo dobiti proviziju. Nakon klika Viator može obraditi oznake promotivne kampanje, vašu IP adresu i podatke o pregledniku te upotrebljavati svoje kolačiće. Ne upravljamo postavkama privatnosti ni kolačićima na Viatoru. Gornja samostalna šetnja je besplatna.",
+    "platformPrivacy": "Viatorova pravila privatnosti",
+    "sitePrivacy": "Naša pravila privatnosti",
+    "cta": "Viator • privatna šetnja (EN)",
+    "sources": "Službene informacije",
+    "hours": "Radno vrijeme",
+    "prices": "Ulaznice"
+  },
+  "en": {
+    "title": "Zagreb • five routes on one map",
+    "description": "Choose a Zagreb route with 15 stops across five walks, time estimates and bus advice for Samobor.",
+    "intro": "With just a morning, head to Dolac. For shade choose Maksimir, for evening reflections cross the Sava to Bundek. With children, check the museum first. Save half a day for Samobor.",
+    "caption": "Schematic map • minutes are estimates from the first stop, except for the round trip from Zagreb",
+    "routes": [
+      {
+        "name": "Culture • Upper Town",
+        "note": "For market browsers. Go before lunch without booking. With a buggy look for the approach via Pod zidom to avoid the main steps.",
+        "stops": [
+          {
+            "name": "Ban Jelačić Square",
+            "note": "Meet by the horse in the morning and face north."
+          },
+          {
+            "name": "Dolac Market",
+            "note": "Climb to the red parasols while the morning stalls are busy. Browsing costs nothing."
+          },
+          {
+            "name": "Stone Gate",
+            "note": "Before noon climb via Radićeva. Pass the chapel quietly and keep the arch clear."
+          }
+        ]
+      },
+      {
+        "name": "Nature • Maksimir",
+        "note": "Birdwatchers can take a tram to Maksimir. This walk needs no zoo ticket. Allow 20–30 minutes back along the avenue.",
+        "stops": [
+          {
+            "name": "Maksimir main gate",
+            "note": "Arrive early and trace the straight central axis on the entrance plan."
+          },
+          {
+            "name": "Main avenue",
+            "note": "Walk straight to the benches in the morning. Listen for different calls at the edge of the lawn and in the canopy."
+          },
+          {
+            "name": "Vidikovac pavilion",
+            "note": "Continue to the foot of the pavilion before noon. Look back down the avenue from outside."
+          }
+        ]
+      },
+      {
+        "name": "Lakes • Bundek",
+        "note": "Inland Zagreb has lakes for waterside photography. Take a bus from the main station towards Bundek. No booking needed. Keep to the walking path.",
+        "stops": [
+          {
+            "name": "Freedom Bridge • south bank",
+            "note": "Start on the embankment in late afternoon and watch the Sava current."
+          },
+          {
+            "name": "Malo jezero • small lake",
+            "note": "Head east in the afternoon. Watch birds from the path and leave the reeds undisturbed."
+          },
+          {
+            "name": "Veliko jezero • large lake",
+            "note": "Continue east to the developed shore in early evening. Catch the reflection before dusk."
+          }
+        ]
+      },
+      {
+        "name": "Families • machines and trains",
+        "note": "Check museum hours and prices first. Confirm the planetarium slot and ticket separately. If closed, start at the station.",
+        "stops": [
+          {
+            "name": "Nikola Tesla Technical Museum",
+            "note": "Start at Savska 18 at opening time. Buy admission and let children sketch the wheels of a vehicle."
+          },
+          {
+            "name": "Zagreb Main Station",
+            "note": "Before lunch walk east via Mihanovićeva. Look for the clock on the station façade."
+          },
+          {
+            "name": "King Tomislav Monument",
+            "note": "Around noon cross the tram tracks at the marked crossing. Compare horse power with the museum engines."
+          }
+        ]
+      },
+      {
+        "name": "Countryside • Samobor woodland edge",
+        "note": "From Zagreb take a bus from Črnomerec to Samobor, allowing 30–60 minutes each way. Pick a return before buying tickets. Include lunch and 40–60 minutes to walk back and wait.",
+        "stops": [
+          {
+            "name": "King Tomislav Square in Samobor",
+            "note": "In the morning walk 15–25 minutes from Samobor bus station to the square. Find the Gradna stream."
+          },
+          {
+            "name": "Samobor Museum",
+            "note": "Before lunch follow the Gradna west to see the exterior of Livadić Manor."
+          },
+          {
+            "name": "Vugrinščak",
+            "note": "At midday continue beside the stream to the woodland edge. Turn back before the climb to the ruins."
+          }
+        ]
+      }
+    ],
+    "walk": "Walk",
+    "stay": "Stay",
+    "free": "Free outdoor stop",
+    "tips": "Trip notes",
+    "advice": [
+      "Save timetables offline. Check roaming and plug compatibility for C/F sockets. Carry a card and small euro notes for stalls. Check entry rules for your passport and keep copies of documents, itinerary and insurance.",
+      "Zip your bag in crowds. Cover shoulders at the chapel. Tips are optional. For emergencies call 112."
+    ],
+    "faqTitle": "Common questions",
+    "faq": [
+      [
+        "What fits into one hour?",
+        "Walk from Ban Jelačić Square to Dolac and back. Save the climb for later."
+      ],
+      [
+        "Can I reach Samobor without a car?",
+        "Yes. Check departures from Črnomerec for your date, especially on Sundays."
+      ],
+      [
+        "Where should I go in summer heat?",
+        "Try Maksimir early. Save Bundek for cooler evening light."
+      ],
+      [
+        "What works with children in rain?",
+        "If the museum is open, linger over the exhibits and skip the station walk."
+      ]
+    ],
+    "other": "Green Horseshoe • separate walk",
+    "tour": "For a licensed guide’s commentary, check available start times. This two-hour private walk starts at Zagreb’s King Tomislav Square and takes in the Art Pavilion exterior, Zrinjevac, Dolac and Upper Town. Museum entry is extra. Check funicular service before relying on the included ticket.",
+    "disclosure": "We may earn a commission if you book through this link. After you click, Viator may process referral identifiers, your IP address and browser information, and use its own cookies. We do not control Viator’s privacy or cookie settings. The self-guided walk above is free.",
+    "platformPrivacy": "Viator privacy policy",
+    "sitePrivacy": "Our privacy policy",
+    "cta": "Viator • view private walk (EN)",
+    "sources": "Official information",
+    "hours": "Hours",
+    "prices": "Tickets"
+  },
+  "de": {
+    "title": "Zagreb • fünf Routen auf einer Karte",
+    "description": "Wählen Sie aus fünf Zagreb-Routen mit 15 Stationen, Zeitplanung und Busverbindung nach Samobor.",
+    "intro": "Nur einen Vormittag Zeit? Dann zum Dolac. Maksimir bietet Schatten, der Bundek südlich der Save abendliche Spiegelungen. Mit Kindern zuerst die Museumszeiten prüfen. Für Samobor einen halben Tag einplanen.",
+    "caption": "Skizze ohne Maßstab • Zeit ab erster Station geschätzt, außer beim Ausflug ab Zagreb",
+    "routes": [
+      {
+        "name": "Kultur • Oberstadt",
+        "note": "Für Marktfreunde. Vor dem Mittagessen ohne Reservierung losgehen. Mit Kinderwagen den Zugang über Pod zidom statt der Haupttreppe suchen.",
+        "stops": [
+          {
+            "name": "Ban-Jelačić-Platz",
+            "note": "Morgens am Reiterstandbild treffen und nach Norden schauen."
+          },
+          {
+            "name": "Markt Dolac",
+            "note": "Vormittags zu den roten Schirmen hinaufsteigen. Der Marktbummel ist gratis."
+          },
+          {
+            "name": "Steintor",
+            "note": "Vor Mittag über die Radićeva bergauf. An der Kapelle leise sein und den Durchgang freihalten."
+          }
+        ]
+      },
+      {
+        "name": "Natur • Maksimir",
+        "note": "Zur Vogelbeobachtung mit der Tram nach Maksimir. Die Strecke braucht keine Zookarte. Für den Rückweg über die Allee 20–30 Minuten lassen.",
+        "stops": [
+          {
+            "name": "Haupteingang Maksimir",
+            "note": "Früh am Eingang die gerade Parkachse auf dem Plan suchen."
+          },
+          {
+            "name": "Hauptallee",
+            "note": "Morgens geradeaus zu den Bänken gehen. Vogelrufe am Wiesenrand und in den Baumkronen vergleichen."
+          },
+          {
+            "name": "Pavillon Vidikovac",
+            "note": "Vormittags bis zum Fuß des Pavillons weitergehen. Von außen die lange Sichtachse zurückverfolgen."
+          }
+        ]
+      },
+      {
+        "name": "Seen • Bundek",
+        "note": "Zagreb liegt im Binnenland. Für Wasserfotos vom Hauptbahnhof mit dem Bus Richtung Bundek fahren. Ohne Reservierung auf dem Fußweg bleiben.",
+        "stops": [
+          {
+            "name": "Freiheitsbrücke • Südufer",
+            "note": "Am späten Nachmittag vom Damm aus die Strömung der Save beobachten."
+          },
+          {
+            "name": "Malo jezero • kleiner See",
+            "note": "Nachmittags nach Osten gehen. Vögel vom Weg aus beobachten und das Schilf meiden."
+          },
+          {
+            "name": "Veliko jezero • großer See",
+            "note": "Am frühen Abend weiter nach Osten zum angelegten Ufer. Spiegelungen vor der Dämmerung aufnehmen."
+          }
+        ]
+      },
+      {
+        "name": "Familien • Maschinen und Züge",
+        "note": "Zuerst Öffnungszeiten und Preise prüfen. Termin und Karte fürs Planetarium separat klären. Bei Schließung am Bahnhof starten.",
+        "stops": [
+          {
+            "name": "Technisches Museum Nikola Tesla",
+            "note": "Zur Öffnung an der Savska 18 Eintrittskarten kaufen. Kinder können die Räder eines Fahrzeugs zeichnen."
+          },
+          {
+            "name": "Zagreber Hauptbahnhof",
+            "note": "Vor dem Mittagessen über die Mihanovićeva nach Osten gehen. Die Uhr an der Bahnhofsfassade suchen."
+          },
+          {
+            "name": "Denkmal für König Tomislav",
+            "note": "Mittags die Tramgleise am markierten Übergang queren. Pferdestärken mit den Motoren im Museum vergleichen."
+          }
+        ]
+      },
+      {
+        "name": "Ins Grüne • Samobor am Waldrand",
+        "note": "Ab Zagreb-Črnomerec mit dem Bus nach Samobor, pro Richtung 30–60 Minuten einplanen. Rückfahrt vor dem Fahrkartenkauf wählen. Mittagessen und 40–60 Minuten für Rückweg und Wartezeit berücksichtigen.",
+        "stops": [
+          {
+            "name": "König-Tomislav-Platz in Samobor",
+            "note": "Morgens vom Busbahnhof Samobor 15–25 Minuten zum Platz gehen. Den Bach Gradna suchen."
+          },
+          {
+            "name": "Museum Samobor",
+            "note": "Vor dem Essen der Gradna westwärts zur Außenansicht von Schloss Livadić folgen."
+          },
+          {
+            "name": "Vugrinščak",
+            "note": "Mittags am Bach zum Waldrand weitergehen. Vor dem Anstieg zur Ruine umkehren."
+          }
+        ]
+      }
+    ],
+    "walk": "Fußweg",
+    "stay": "Aufenthalt",
+    "free": "Draußen kostenfrei",
+    "tips": "Reisetipps",
+    "advice": [
+      "Fahrpläne offline speichern. Roaming und Stecker für C/F prüfen. Karte und kleine Euro-Scheine für Marktstände mitnehmen. Einreisebestimmungen je nach Pass prüfen und Kopien von Dokumenten, Reiseplan und Versicherung sichern.",
+      "Im Gedränge Tasche schließen. An der Kapelle Schultern bedecken. Trinkgeld ist freiwillig. Im Notfall 112 wählen."
+    ],
+    "faqTitle": "Häufige Fragen",
+    "faq": [
+      [
+        "Was geht in einer Stunde?",
+        "Vom Ban-Jelačić-Platz zum Dolac und zurück. Den Aufstieg verschieben."
+      ],
+      [
+        "Ohne Auto nach Samobor?",
+        "Ja. Abfahrt ab Črnomerec für den Reisetag prüfen, besonders sonntags."
+      ],
+      [
+        "Wohin bei Sommerhitze?",
+        "Früh in den Maksimir. Zum Bundek erst bei tiefer Sonne."
+      ],
+      [
+        "Was tun mit Kindern bei Regen?",
+        "Bei geöffnetem Museum länger bei den Exponaten bleiben und den Bahnhof auslassen."
+      ]
+    ],
+    "other": "Grünes Hufeisen • eigener Spaziergang",
+    "tour": "Für Erläuterungen mit lizenzierter Führung vorab den Termin prüfen. Die zweistündige Privatführung beginnt am König-Tomislav-Platz in Zagreb und führt über Kunstpavillon (außen), Zrinjevac und Dolac zur Oberstadt. Museumseintritte sind extra. Betrieb der Standseilbahn trotz enthaltener Fahrkarte prüfen.",
+    "disclosure": "Bei einer Buchung über diesen Link erhalten wir möglicherweise eine Provision. Nach dem Klick kann Viator Werbekennungen, Ihre IP-Adresse und Browserdaten verarbeiten und eigene Cookies verwenden. Wir haben keinen Einfluss auf die Datenschutz- und Cookie-Einstellungen bei Viator. Der Spaziergang auf eigene Faust ist kostenlos.",
+    "platformPrivacy": "Datenschutzerklärung von Viator",
+    "sitePrivacy": "Unsere Datenschutzerklärung",
+    "cta": "Viator • Privatführung ansehen (EN)",
+    "sources": "Offizielle Informationen",
+    "hours": "Öffnungszeiten",
+    "prices": "Eintritt"
+  },
+  "zh": {
+    "title": "萨格勒布旅行地图 · 五条主题路线",
+    "description": "按时间挑选萨格勒布五条路线，查看15个点位的步行衔接、博物馆购票和萨莫博尔往返安排。",
+    "intro": "只有一个上午就逛多拉茨市场。想避暑去马克西米尔，傍晚过萨瓦河看邦德克湖倒影。带孩子先看科技馆开放时间，去萨莫博尔则留出半天。",
+    "caption": "方位示意，不按比例。除郊游含往返外，各线从首站起算，时间为预估。",
+    "routes": [
+      {
+        "name": "人文 · 上城",
+        "note": "适合喜欢逛市场的人，午饭前出发，无须预约。推车可从 Pod zidom 一侧找入口，避开正面长阶。",
+        "stops": [
+          {
+            "name": "耶拉契奇总督广场",
+            "note": "早晨在骑马像集合，面向北找市场台阶。"
+          },
+          {
+            "name": "多拉茨市场",
+            "note": "趁早沿台阶上行看红伞下的摊位，逛市集免费。"
+          },
+          {
+            "name": "石门",
+            "note": "午前经 Radićeva 街上坡。经过小礼拜堂时轻声慢行，别堵住拱门。"
+          }
+        ]
+      },
+      {
+        "name": "生态 · 马克西米尔",
+        "note": "观鸟可乘电车到 Maksimir，这段散步不用买动物园门票。沿原路返回另留20至30分钟。",
+        "stops": [
+          {
+            "name": "马克西米尔公园正门",
+            "note": "清早在入口导览图上认准笔直的林荫道。"
+          },
+          {
+            "name": "中央林荫道",
+            "note": "上午从门口直行到长椅，听草坪边和树冠里的鸟鸣有什么不同。"
+          },
+          {
+            "name": "维迪科瓦茨观景亭",
+            "note": "午前继续走到亭下，从室外回望整条林荫道。"
+          }
+        ]
+      },
+      {
+        "name": "水景 · 邦德克双湖",
+        "note": "萨格勒布地处内陆，拍水景可从火车总站乘公交往 Bundek。散步免预约，留意区分步道和轮滑道。",
+        "stops": [
+          {
+            "name": "自由桥 · 南岸",
+            "note": "下午稍晚从桥南堤岸看萨瓦河水流。"
+          },
+          {
+            "name": "小湖 Malo jezero",
+            "note": "午后向东，从步道观鸟，别走进芦苇丛。"
+          },
+          {
+            "name": "大湖 Veliko jezero",
+            "note": "傍晚继续向东到开阔湖岸，天黑前拍倒影。"
+          }
+        ]
+      },
+      {
+        "name": "亲子 · 机械与火车",
+        "note": "带孩子先查科技馆开放时间及票价，天文馆场次和票另查。闭馆日从车站开始。",
+        "stops": [
+          {
+            "name": "尼古拉·特斯拉技术博物馆",
+            "note": "早上开馆时到 Savska 18 购票，让孩子挑一辆车画下轮子。"
+          },
+          {
+            "name": "萨格勒布火车总站",
+            "note": "午饭前经 Mihanovićeva 街向东走，在车站正面找大钟。"
+          },
+          {
+            "name": "托米斯拉夫国王骑马像",
+            "note": "中午走标示过街处跨过电车轨道，聊聊马力和刚看过的发动机。"
+          }
+        ]
+      },
+      {
+        "name": "乡野 · 萨莫博尔溪谷林缘",
+        "note": "从萨格勒布 Črnomerec 乘巴士到萨莫博尔，单程预留30至60分钟。买票前先选返程班次，留出午饭时间及40至60分钟步行回站和候车。",
+        "stops": [
+          {
+            "name": "萨莫博尔的托米斯拉夫国王广场",
+            "note": "早晨从萨莫博尔汽车站步行15至25分钟到广场，找到 Gradna 溪。"
+          },
+          {
+            "name": "萨莫博尔博物馆",
+            "note": "午前沿溪向西，到利瓦迪奇庄园看博物馆外观。"
+          },
+          {
+            "name": "武格林什恰克林缘",
+            "note": "中午沿溪继续到林缘，在上山去遗址之前折返。"
+          }
+        ]
+      }
+    ],
+    "walk": "步行",
+    "stay": "停留",
+    "free": "户外免费",
+    "tips": "出行提示",
+    "advice": [
+      "离线保存时刻表，确认漫游和欧规 C/F 插座适配。带银行卡和小额欧元逛市场。按护照核查签证要求，另存证件、行程和保险副本。",
+      "人多时拉好包链，礼拜堂旁遮好肩膀，小费随意。紧急情况拨112。"
+    ],
+    "faqTitle": "常见问题",
+    "faq": [
+      [
+        "只有一小时怎么走？",
+        "从总督广场走到市场再返回，改天再爬坡。"
+      ],
+      [
+        "去萨莫博尔要租车吗？",
+        "不用。查当天从 Črnomerec 出发的班次，周日尤其要核对。"
+      ],
+      [
+        "夏季怕热选哪条？",
+        "早去马克西米尔，等日头弱了再去湖边。"
+      ],
+      [
+        "下雨带孩子去哪？",
+        "科技馆开放时多看一会儿展品，省去步行到车站的一段。"
+      ]
+    ],
+    "other": "另看绿马蹄独立步行路线",
+    "tour": "想听持证导游讲解可提前选时段。两小时私人团在萨格勒布托米斯拉夫国王广场集合，途经艺术馆外观、兹里涅瓦茨、多拉茨和上城。各馆门票另计，含缆车票，运营情况须另查。",
+    "disclosure": "通过此链接预订，本站可能获得佣金。点击后，Viator 可能会处理推广标识、您的 IP 地址及浏览器信息，并使用其平台的 Cookie。本站无法控制 Viator 的隐私和 Cookie 设置。上方自助步行免费。",
+    "platformPrivacy": "Viator 隐私政策",
+    "sitePrivacy": "本站隐私政策",
+    "cta": "Viator · 查看私人步行团（英文页）",
+    "sources": "官方信息",
+    "hours": "开放时间",
+    "prices": "票价"
+  }
+}

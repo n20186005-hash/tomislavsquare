@@ -429,48 +429,9 @@
     ]
   },
   "weather": {
-    "title": "Wetter & Vorhersage",
-    "subtitle": "Aktuelle Bedingungen am Platz und 5-Tage-Ausblick",
-    "note": "Aktuelle Bedingungen und 5-Tage-Vorhersage für den Platz, aktualisiert alle 30 Minuten. Datenquelle:",
-    "labels": {
-      "current": "Aktuelle Bedingungen",
-      "feelsLike": "Gefühlt",
-      "humidity": "Luftfeuchtigkeit",
-      "wind": "Wind",
-      "precipitation": "Niederschlag"
-    },
-    "unavailableTitle": "Wetterdaten nicht verfügbar",
-    "unavailableText": "Die Live-Vorhersage konnte gerade nicht geladen werden. Aktuelle Bedingungen in Zagreb finden Sie bei Open-Meteo.",
-    "codes": {
-      "0": "Klarer Himmel",
-      "1": "Überwiegend klar",
-      "2": "Teilweise bewölkt",
-      "3": "Bedeckt",
-      "45": "Nebel",
-      "48": "Gefrierender Nebel",
-      "51": "Leichter Nieselregen",
-      "53": "Mäßiger Nieselregen",
-      "55": "Dichter Nieselregen",
-      "56": "Leichter gefrierender Nieselregen",
-      "57": "Dichter gefrierender Nieselregen",
-      "61": "Leichter Regen",
-      "63": "Mäßiger Regen",
-      "65": "Starker Regen",
-      "66": "Leichter gefrierender Regen",
-      "67": "Starker gefrierender Regen",
-      "71": "Leichter Schneefall",
-      "73": "Mäßiger Schneefall",
-      "75": "Starker Schneefall",
-      "77": "Schneegriesel",
-      "80": "Leichte Regenschauer",
-      "81": "Mäßige Regenschauer",
-      "82": "Kräftige Regenschauer",
-      "85": "Leichte Schneeschauer",
-      "86": "Starke Schneeschauer",
-      "95": "Gewitter",
-      "96": "Gewitter mit leichtem Hagel",
-      "99": "Gewitter mit schwerem Hagel"
-    }
+    "title": "Wetter in Zagreb",
+    "subtitle": "Prüfen Sie vor dem Spaziergang über den Platz die Tagesvorhersage des kroatischen Wetterdienstes (DHMZ).",
+    "forecast": "Zagreb heute bei DHMZ (Englisch)"
   },
   "basicInfo": {
     "title": "Grundinformationen",

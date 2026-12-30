@@ -4,6 +4,12 @@ import { useLocale, useMessages } from 'next-intl';
 
 export default function TopicHighlights() {
   const locale = useLocale();
+  const mapTitle: Record<string, string> = {
+    "hr": "Zagreb • pet ruta na karti",
+    "en": "Zagreb • five routes on one map",
+    "de": "Zagreb • fünf Routen auf einer Karte",
+    "zh": "萨格勒布旅行地图 · 五条主题路线"
+  };
   const messages = useMessages() as any;
   const data = messages?.topicLinks;
   if (!data) return null;
@@ -42,6 +48,11 @@ export default function TopicHighlights() {
             </a>
           ))}
         </div>
+        <p className="mt-6 text-center">
+          <a className="font-semibold underline underline-offset-4" href={`/${locale}/zagreb-route-map`}>
+            {mapTitle[locale]} →
+          </a>
+        </p>
       </div>
     </section>
   );
