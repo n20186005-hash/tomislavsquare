@@ -599,7 +599,7 @@
   },
   "privacy": {
     "title": "Datenschutzrichtlinie",
-    "lastUpdated": "Zuletzt aktualisiert: 2. September 2026",
+    "lastUpdated": "Zuletzt aktualisiert: 30. Dezember 2026",
     "sections": [
       {
         "heading": "Informationserfassung",
@@ -612,6 +612,11 @@
       {
         "heading": "Datensicherheit und Schutz",
         "content": "Wir verpflichten uns, die Sicherheit Ihrer Privatsphäre zu schützen und verkaufen, vermieten oder handeln Ihre Surf-Daten nicht an kommerzielle Drittorganisationen."
+      },
+      {
+        "heading": "Partnerlinks zu Viator",
+        "content": "Wenn Sie über unseren Partnerlink bei Viator buchen, erhalten wir möglicherweise eine Provision. Beim Anklicken kann Viator eine Kampagnenkennung, Ihre IP-Adresse und Browserdaten erhalten und eigene Cookies verwenden. Die Cookie-Einstellungen dieser Website gelten nicht für Viator.",
+        "viatorPrivacy": "Datenschutzerklärung von Viator"
       }
     ]
   },

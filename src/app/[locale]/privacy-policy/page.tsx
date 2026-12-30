@@ -39,7 +39,7 @@ function PrivacyContent() {
   const locale = useLocale();
   const messages = useMessages() as any;
   const homeHref = `/${locale}`;
-  const sections = (messages?.privacy?.sections || []) as Array<{ heading: string; content: string }>;
+  const sections = (messages?.privacy?.sections || []) as Array<{ heading: string; content: string; viatorPrivacy?: string }>;
 
   return (
     <div className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
@@ -70,6 +70,14 @@ function PrivacyContent() {
               </h2>
               <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
                 {section.content}
+                {section.viatorPrivacy && (
+                  <>
+                    {' '}
+                    <a href="https://www.viator.com/support/privacyPolicy" rel="noreferrer" className="underline underline-offset-4">
+                      {section.viatorPrivacy}
+                    </a>
+                  </>
+                )}
               </p>
             </div>
           ))}

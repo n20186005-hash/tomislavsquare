@@ -599,7 +599,7 @@
   },
   "privacy": {
     "title": "Politika privatnosti",
-    "lastUpdated": "Posljednje ažuriranje: 2. rujna 2026.",
+    "lastUpdated": "Posljednje ažuriranje: 30. prosinca 2026.",
     "sections": [
       {
         "heading": "Prikupljanje informacija",
@@ -612,6 +612,11 @@
       {
         "heading": "Sigurnost i zaštita podataka",
         "content": "Predani smo zaštiti sigurnosti vaših podataka o privatnosti te nećemo prodavati, iznajmljivati niti razmjenjivati vaše podatke o pregledavanju trećim komercijalnim organizacijama."
+      },
+      {
+        "heading": "Partnerske poveznice na Viator",
+        "content": "Ako rezervirate putem naše partnerske poveznice, možemo dobiti proviziju. Kada kliknete na poveznicu, Viator može primiti oznaku kampanje, vašu IP adresu i podatke o pregledniku te upotrebljavati vlastite kolačiće. Postavke kolačića na ovoj stranici ne upravljaju Viatorovim kolačićima.",
+        "viatorPrivacy": "Viatorova pravila privatnosti"
       }
     ]
   },

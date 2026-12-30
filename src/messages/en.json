@@ -599,7 +599,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: September 2, 2026",
+    "lastUpdated": "Last updated: December 30, 2026",
     "sections": [
       {
         "heading": "Information Collection",
@@ -612,6 +612,11 @@
       {
         "heading": "Data Security and Protection",
         "content": "We are committed to protecting the security of your privacy data and will not sell, rent, or trade your browsing data to third-party commercial organisations."
+      },
+      {
+        "heading": "Viator affiliate links",
+        "content": "We may earn a commission if you book through our Viator affiliate link. When you click it, Viator may receive a campaign identifier, your IP address and browser information, and may use its own cookies. Our cookie settings do not control Viator’s cookies.",
+        "viatorPrivacy": "Viator privacy policy"
       }
     ]
   },

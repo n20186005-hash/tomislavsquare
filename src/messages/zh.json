@@ -599,7 +599,7 @@
   },
   "privacy": {
     "title": "隐私政策",
-    "lastUpdated": "最后更新：2026年9月2日",
+    "lastUpdated": "最后更新：2026年12月30日",
     "sections": [
       {
         "heading": "信息收集",
@@ -612,6 +612,11 @@
       {
         "heading": "数据安全与保护",
         "content": "我们致力于保护您的隐私数据安全，不会将您的浏览数据出售、出租或交易给第三方商业组织。"
+      },
+      {
+        "heading": "Viator 推广链接",
+        "content": "通过本站的 Viator 推广链接预订，本站可能获得佣金。点击链接后，Viator 可能会收到推广标识、您的 IP 地址和浏览器信息，并使用自己的 Cookie。本站的 Cookie 设置无法控制 Viator 的 Cookie。",
+        "viatorPrivacy": "Viator 隐私政策"
       }
     ]
   },
